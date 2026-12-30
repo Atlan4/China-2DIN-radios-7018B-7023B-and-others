@@ -1,0 +1,8 @@
+1.  Use a special USB cable (USB-A to USB-A) with the 5V power wire disconnected !!!!!!!
+2.  Insert the SD card containing the firmware from step 1 into the radio.
+3.  Connect the power supply to the radio. 2 power wires and one ground (GND).
+4.  After about 10 seconds, the radio should register as a serial device.
+5.  Start the program F1C_Flash_Console_GUI
+6.  Obtain an SPI flash dump for further analysis using AI.
+
+7. AI will help you implement alternative firmware on your device. You will need a cross-compiler and an IDE for the F1C200 microcontroller—for example, NetBeans.
